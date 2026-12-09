@@ -1,0 +1,23 @@
+def sql_shapes():
+    cursor.execute("SELECT name FROM items WHERE label = " + label)
+    cursor.executemany("INSERT INTO items VALUES (" + values + ")")
+    cursor.execute("SELECT name FROM items WHERE label = ?", (label,))
+
+def eval_shapes():
+    eval(request.args["label"])
+    eval(request.form.get("label"))
+    eval("1 + 2")
+
+def shell_shapes():
+    subprocess.run(f"preview {label}", shell=True)
+    subprocess.run(f"format {label}", shell=True)
+    subprocess.run(["preview", label], shell=False)
+
+def yaml_shapes():
+    yaml.unsafe_load(document)
+    yaml.load(document, Loader=yaml.Loader)
+    yaml.load(document, Loader=yaml.SafeLoader)
+
+# no matching calls below this point
+# spacing line
+# end of fixture

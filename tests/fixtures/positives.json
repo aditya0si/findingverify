@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p01",
+    "file": "patterns.py.txt",
+    "line": 2,
+    "rule": "SQL_CONCAT",
+    "title": "p01",
+    "evidence": ""
+  },
+  {
+    "id": "p02",
+    "file": "patterns.py.txt",
+    "line": 3,
+    "rule": "SQL_CONCAT",
+    "title": "p02",
+    "evidence": ""
+  },
+  {
+    "id": "p03",
+    "file": "patterns.py.txt",
+    "line": 7,
+    "rule": "REQUEST_EVAL",
+    "title": "p03",
+    "evidence": ""
+  },
+  {
+    "id": "p04",
+    "file": "patterns.py.txt",
+    "line": 8,
+    "rule": "REQUEST_EVAL",
+    "title": "p04",
+    "evidence": ""
+  },
+  {
+    "id": "p05",
+    "file": "patterns.py.txt",
+    "line": 12,
+    "rule": "SHELL_INTERPOLATION",
+    "title": "p05",
+    "evidence": ""
+  },
+  {
+    "id": "p06",
+    "file": "patterns.py.txt",
+    "line": 13,
+    "rule": "SHELL_INTERPOLATION",
+    "title": "p06",
+    "evidence": ""
+  },
+  {
+    "id": "p07",
+    "file": "patterns.py.txt",
+    "line": 17,
+    "rule": "UNSAFE_YAML",
+    "title": "p07",
+    "evidence": ""
+  },
+  {
+    "id": "p08",
+    "file": "patterns.py.txt",
+    "line": 18,
+    "rule": "UNSAFE_YAML",
+    "title": "p08",
+    "evidence": ""
+  }
+]
